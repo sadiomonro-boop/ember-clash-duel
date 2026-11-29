@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ember Clash Duel — an original two-player fighting game. Ember vs Tide, best of 3 rounds, in the Ember Ring.">
+<title>Ember Clash Duel — Two-Player Fighting Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="help">
+    <span><b>P1 Ember</b> — A/D move · W jump · S block · F jab · G kick · H emberbolt</span>
+    <span><b>P2 Tide</b> — ←/→ move · ↑ jump · ↓ block · , jab · . kick · / tidebolt</span>
+    <span>Enter start · R rematch · T demo fight · M sound</span>
+  </div>
+  <div id="debug"></div>
+  <noscript><p style="text-align:center">Ember Clash Duel needs JavaScript to play.</p></noscript>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
